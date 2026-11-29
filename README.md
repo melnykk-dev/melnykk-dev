@@ -2,7 +2,7 @@
 
 ![Artem Melnyk - I build doors, then walk through them.](banner.svg)
 
-**[Portfolio](https://melnykk.erthiox.com) · [Erthiox](https://erthiox.com) · [LinkedIn](https://ca.linkedin.com/in/melnykkk)**
+<a href="https://melnykk.erthiox.com"><img src="btn-portfolio.svg" alt="Portfolio"></a>&nbsp;&nbsp;<a href="https://erthiox.com"><img src="btn-erthiox.svg" alt="Erthiox"></a>&nbsp;&nbsp;<a href="https://ca.linkedin.com/in/melnykkk"><img src="btn-linkedin.svg" alt="LinkedIn"></a>
 
 </div>
 
@@ -42,7 +42,7 @@ Build by day, defend from skeleton waves by night, face a golem boss every fifth
 
 <div align="center">
 
-<a href="https://melnykk.erthiox.com/credentials.html"><img src="https://melnykk.erthiox.com/assets/logo-goldman-sachs.svg" height="56" alt="Goldman Sachs"></a>&nbsp;&nbsp;&nbsp;<a href="https://melnykk.erthiox.com/credentials.html"><picture><source media="(prefers-color-scheme: dark)" srcset="logo-bloomberg-white.svg"><img src="https://melnykk.erthiox.com/assets/logo-bloomberg.svg" height="34" alt="Bloomberg"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://melnykk.erthiox.com/credentials.html"><img src="https://melnykk.erthiox.com/assets/logo-bcg.svg" height="34" alt="BCG"></a>&nbsp;&nbsp;&nbsp;<a href="https://melnykk.erthiox.com/credentials.html"><img src="https://melnykk.erthiox.com/assets/logo-google-cloud.svg" height="56" alt="Google"></a>
+<a href="https://melnykk.erthiox.com/credentials.html"><img src="certified-by.svg" alt="Certified by Goldman Sachs, Bloomberg, BCG and Google"></a>
 
 **45 certifications** - Wall Street 4 · Forage simulations 20 · LinkedIn Learning 7 · Google Cloud 11 · Other 3
 
@@ -115,7 +115,7 @@ I build scalable EdTech that democratizes learning: free platforms, gamified eng
 
 <div align="center">
 
-**[Portfolio](https://melnykk.erthiox.com) · [LinkedIn](https://ca.linkedin.com/in/melnykkk) · [Substack](https://melnykk.substack.com) · [GitHub](https://github.com/melnykk-dev) · [X](https://twitter.com/melnykkk)**
+<a href="https://melnykk.erthiox.com"><img src="btn-portfolio.svg" alt="Portfolio"></a>&nbsp;&nbsp;<a href="https://ca.linkedin.com/in/melnykkk"><img src="btn-linkedin.svg" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="https://melnykk.substack.com"><img src="btn-substack.svg" alt="Substack"></a>&nbsp;&nbsp;<a href="https://github.com/melnykk-dev"><img src="btn-github.svg" alt="GitHub"></a>&nbsp;&nbsp;<a href="https://twitter.com/melnykkk"><img src="btn-x.svg" alt="X"></a>
 
 *Open to co-op, collaboration, and speaking on EdTech, free education, and building in public.*
 
