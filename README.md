@@ -24,17 +24,14 @@
 
 ## What I built
 
-### [Erthiox](https://erthiox.com) - free learning for everyone
+<div align="center">
 
-Free interactive learning: 1,000+ courses, labs, roadmaps and verified certificates. [Free on the Microsoft Store](https://apps.microsoft.com/detail/9NP34V3KXCWR).
+| [![Erthiox](card-erthiox.svg)](https://erthiox.com) | [![VillageZ](card-villagez.svg)](https://apps.microsoft.com/detail/9PML7ZW6B21B) | [![SimWealth](card-simwealth.svg)](https://apps.microsoft.com/detail/9P5T10JWB3MV) |
+|:---:|:---:|:---:|
 
-### [VillageZ](https://apps.microsoft.com/detail/9PML7ZW6B21B) - a cozy pixel-art village builder
+*All three free on the Microsoft Store: [Erthiox](https://apps.microsoft.com/detail/9NP34V3KXCWR) · [VillageZ](https://apps.microsoft.com/detail/9PML7ZW6B21B) · [SimWealth](https://apps.microsoft.com/detail/9P5T10JWB3MV)*
 
-Build by day, defend from skeleton waves by night, face a golem boss every fifth wave. [Free on the Microsoft Store](https://apps.microsoft.com/detail/9PML7ZW6B21B).
-
-### [SimWealth](https://apps.microsoft.com/detail/9P5T10JWB3MV) - free, offline financial education
-
-100 money simulations, 25 Academy articles, quizzes, flashcards, and a SimBot that answers from real US government sources. No accounts, no cloud. [Free on the Microsoft Store](https://apps.microsoft.com/detail/9P5T10JWB3MV).
+</div>
 
 ---
 
@@ -68,8 +65,8 @@ Build by day, defend from skeleton waves by night, face a golem boss every fifth
 
 <div align="center">
 
-[![Artem's GitHub stats](https://github-readme-stats.vercel.app/api?username=melnykk-dev&show_icons=true&theme=dark&title_color=FF4D00&text_color=FFFFFF&icon_color=C5A880&bg_color=0D0D0D&hide_border=true)](https://github.com/melnykk-dev)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=melnykk-dev&layout=compact&theme=dark&title_color=FF4D00&text_color=FFFFFF&bg_color=0D0D0D&hide_border=true)](https://github.com/melnykk-dev)
+[![Artem's GitHub stats](https://github-readme-stats.anuraghazra1.vercel.app/api?username=melnykk-dev&show_icons=true&theme=dark&title_color=FF4D00&text_color=FFFFFF&icon_color=C5A880&bg_color=0D0D0D&hide_border=true)](https://github.com/melnykk-dev)
+[![Top Langs](https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=melnykk-dev&layout=compact&theme=dark&title_color=FF4D00&text_color=FFFFFF&bg_color=0D0D0D&hide_border=true)](https://github.com/melnykk-dev)
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=melnykk-dev&theme=dark&background=0D0D0D&stroke=FF4D00&ring=FF4D00&fire=FF4D00&currStreakLabel=C5A880)](https://github.com/melnykk-dev)
 
@@ -93,11 +90,29 @@ Build by day, defend from skeleton waves by night, face a golem boss every fifth
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,python,postgres,mongodb,tailwind,docker,aws,graphql,git,github,vscode,figma&theme=dark)](https://skillicons.dev)
+**Languages**
 
-| Backend | Frontend | DevOps | Data |
-|:---:|:---:|:---:|:---:|
-| Node.js, Python, PostgreSQL, MongoDB | React, TypeScript, Tailwind CSS, Next.js | Docker, AWS, CI/CD | Analytics, SQL, Visualization |
+[![Languages](https://skillicons.dev/icons?i=html,css,js,ts,python,cs&theme=dark)](https://skillicons.dev)
+
+**Web and apps**
+
+[![Web and apps](https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,firebase,vercel,vite,npm&theme=dark)](https://skillicons.dev)
+
+**Games and desktop**
+
+[![Games and desktop](https://skillicons.dev/icons?i=godot,windows,visualstudio,dotnet&theme=dark)](https://skillicons.dev)
+
+**Tools**
+
+[![Tools](https://skillicons.dev/icons?i=git,github,githubactions,vscode,figma,docker,linux,bash,powershell&theme=dark)](https://skillicons.dev)
+
+**Data and cloud**
+
+[![Data and cloud](https://skillicons.dev/icons?i=postgres,mongodb,graphql,aws,gcp&theme=dark)](https://skillicons.dev)
+
+| Languages | Web and apps | Games and desktop | Tools | Data and cloud |
+|:---:|:---:|:---:|:---:|:---:|
+| HTML, CSS, JavaScript, TypeScript, Python, C# | React, Next.js, Node.js, Tailwind, Firebase, Vercel | Godot, Windows, Visual Studio, .NET | Git, GitHub Actions, VS Code, Figma, Docker, Linux | PostgreSQL, MongoDB, GraphQL, AWS, Google Cloud |
 
 </div>
 
