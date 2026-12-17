@@ -2,7 +2,7 @@
 
 ![Artem Melnyk - I build. I ship. The numbers hold.](banner.svg)
 
-<a href="https://melnykk.erthiox.com"><img src="btn-portfolio.svg" alt="Portfolio"></a>&nbsp;&nbsp;<a href="https://erthiox.com"><img src="btn-erthiox.svg" alt="Erthiox"></a>&nbsp;&nbsp;<a href="https://academy.erthiox.com"><img src="btn-academy.svg" alt="Erthiox Academy"></a>&nbsp;&nbsp;<a href="https://ca.linkedin.com/in/melnykkk"><img src="btn-linkedin.svg" alt="LinkedIn"></a>
+<a href="https://melnykk.erthiox.com"><img src="btn-portfolio.svg" alt="Portfolio"></a>&nbsp;&nbsp;<a href="https://erthiox.com"><img src="btn-erthiox.svg" alt="Erthiox"></a>&nbsp;&nbsp;<a href="https://academy.erthiox.com"><img src="btn-academy.svg" alt="Erthiox Academy"></a>
 
 **Artem Melnyk builds free financial systems at institutional scale - 1,000+ courses, 100 simulations, 45 Wall Street credentials.**
 
@@ -185,7 +185,7 @@ Co-op, partnerships, speaking, or a project worth doing properly. Serious inquir
 
 melnykk.cooperation@gmail.com
 
-<a href="https://melnykk.erthiox.com"><img src="btn-portfolio.svg" alt="Portfolio"></a>&nbsp;&nbsp;<a href="https://ca.linkedin.com/in/melnykkk"><img src="btn-linkedin.svg" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="https://melnykk.substack.com"><img src="btn-substack.svg" alt="Substack"></a>&nbsp;&nbsp;<a href="https://github.com/melnykk-dev"><img src="btn-github.svg" alt="GitHub"></a>&nbsp;&nbsp;<a href="https://twitter.com/melnykkk"><img src="btn-x.svg" alt="X"></a>
+<a href="https://melnykk.erthiox.com"><img src="btn-portfolio.svg" alt="Portfolio"></a>
 
 *Open to co-op, collaboration, and speaking on FinTech, free education, and building in public.*
 
