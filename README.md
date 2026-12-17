@@ -18,9 +18,11 @@ Certified by Goldman Sachs, Bloomberg, BCG and Google Cloud. Trusted by the lear
 
 <div align="center">
 
-| **500+** | **2,000+** | **12+** | **200+** |
+| **500+** | **2,000+** | **$21,000+** | **200+** |
 |:---:|:---:|:---:|:---:|
-| People led in a single event | People reached on live stream | Countries covered | Students on the Academy |
+| People led in a single event | People reached on live stream | Personal sales in 7 months | Students on the Academy |
+
+<sub>Generated approximately $21,000 in personal sales over 7 months, averaging $700 per week. No commission was received.</sub>
 
 </div>
 
@@ -162,6 +164,8 @@ Goldman Sachs · Bloomberg · BCG · Citi · Bank of America · Google Cloud · 
 Finance runs on tools most people never get to touch. I build them, ship them free, and put them in the Microsoft Store where anyone can open them.
 
 Software Development and Network Engineering, first year. I moved countries, rebuilt my education in a new language, and kept building the whole way: 11 years of piano, 6 years of art school, and a FinTech company whose tools are used in 12+ countries.
+
+Generated approximately $21,000 in personal sales over 7 months, averaging $700 per week.
 
 **Now** - Broadcast Lead, St. Dominic's Parish
 
